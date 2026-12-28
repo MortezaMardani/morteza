@@ -1,5 +1,5 @@
 ---
-title: "Morteza Mardani — Lead Scientist in Generative AI"
+title: "Morteza Mardani — Principal Research Scientist & Tech Lead"
 ---
 
 <img src="images/morteza.png" alt="Morteza" style="max-width: 160px; border-radius: 50%; margin-bottom: 1.5rem; box-shadow: 0 0 10px rgba(0,0,0,0.15);">
@@ -8,15 +8,13 @@ title: "Morteza Mardani — Lead Scientist in Generative AI"
 
 ## 🧠 About Me
 
-I am a **Principal Scientist** at [**NVIDIA Fundamental Generative AI Research (GenAIR)**](https://research.nvidia.com/labs/genair/).
+I am a **Principal Research Scientist and Tech Lead** at [**NVIDIA Research**](https://research.nvidia.com/labs/genair/), building **frontier agentic AI** and **diffusion/flow foundation models** and shipping them into products across **language**, **vision**, and **science**.
 
-I lead the development of next-generation **generative AI foundation models**, with a focus on scaling principled algorithms from theory to real-world impact.
+I set research direction and lead teams from first principles to deployment: **large-scale pre-training**, **post-training**, and **fast inference**. I stay deeply hands-on, writing code and training models at scale with distributed training. I am currently building **agents for coding and scientific discovery**.
 
-My work bridges theory and practice of generative learning to advance generative AI. I am deeply interested in both algorithmic/theoretical foundations of generative modeling, and its real-world applications across **language**, **vision**, and **science**.
+A key thread of my work is **diffusion language models for fast agentic AI**. Agents chain long sequences of reasoning, coding, and tool calls, so their speed is bounded by token-by-token decoding. Our open-sourced diffusion LLMs, [**Nemotron-Labs-Sigma**](https://research.nvidia.com/labs/genair/sigma/) and [**Nemotron-Labs-Diffusion**](https://github.com/NVlabs/Nemotron-Labs-Diffusion), generate many tokens per forward pass and deliver several times the throughput of standard autoregressive models.
 
-I am currently focused on **LLMs**, **diffusion language models**, and training/inference strategies for **fast agentic AI**. Recent efforts include scaling continuous latent diffusion for text, advancing tri-mode language models that unify autoregressive and diffusion decoding, and improving high-throughput generation.
-
-Previously, I led major work on diffusion foundation models for scientific simulation, including core technology for NVIDIA's Earth-2 digital twin. This work has been integrated into NVIDIA products and adopted by major partners such as **The Weather Channel**.
+My work has moved from research into widely used systems, including the first AI-based global weather foundation model (**FourCastNet**) and generative weather downscaling (**CorrDiff**), published in **Nature** and adopted by **The Weather Channel**.
 
 
 ---
@@ -33,6 +31,9 @@ I serve as an **IEEE SPS Distinguished Industry Speaker**, and a recipient of th
 
 ## 📰 News
 
+- **December 7, 2026** — First live demo of **Nemotron-Labs-Sigma** at the NVIDIA booth at **NeurIPS 2026** (Sydney).
+- **November 16, 2026** — Released **Nemotron-Labs-Sigma**, an open model family of continuous diffusion language models: 14 checkpoints at 3B/8B (base, instruct, few-step distilled, and self-speculative). Distilled models generate 8 tokens per forward on math and 4 on code with accuracy preserved, and self-speculation gives ~3.5x speedup over next-token prediction. [Project page](https://research.nvidia.com/labs/genair/sigma/) | [Model family (Hugging Face)](https://huggingface.co/collections/nvidia/nemotron-labs-sigma) | [Announcement](https://x.com/MardaniMorteza/status/2122392994188079562)
+- **October 2, 2026** — Posted on arXiv: *Large Language Continuous Diffusion Models* (Nemotron-Labs-Sigma paper) ([arXiv](https://arxiv.org/abs/2610.02665))
 - **2026** — Released **Nemotron-Labs-Diffusion**: the first tri-mode language model family that unifies autoregressive, diffusion, and self-speculation decoding in one set of weights (switchable via attention masks at inference), delivering strong quality with up to ~4x single-user throughput gains. [Tech report](https://lnkd.in/g8PFE6Hi) | [Open-source models](https://lnkd.in/gbU7G6Em)
 - **May 18, 2026** — Posted on arXiv: *Continuous Diffusion Scales Competitively with Discrete Diffusion for Language* ([arXiv](https://arxiv.org/abs/2605.18530))
 - **April 3, 2026** — Posted on arXiv: *Understanding Latent Diffusability via Fisher Geometry* ([arXiv](https://arxiv.org/abs/2604.02751))
