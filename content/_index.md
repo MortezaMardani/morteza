@@ -10,9 +10,7 @@ title: "Morteza Mardani — Principal Research Scientist & Tech Lead"
 
 I am a **Principal Research Scientist and Tech Lead** at [**NVIDIA Research**](https://research.nvidia.com/labs/genair/), building **frontier agentic AI** and **diffusion/flow foundation models** and shipping them into products across **language**, **vision**, and **science**.
 
-I set research direction and lead teams from first principles to deployment: **large-scale pre-training**, **post-training**, and **fast inference**. I stay deeply hands-on, writing code and training models at scale with distributed training. I am currently building **agents for coding and scientific discovery**.
-
-A key thread of my work is **diffusion language models for fast agentic AI**. Agents chain long sequences of reasoning, coding, and tool calls, so their speed is bounded by token-by-token decoding. Our open-sourced diffusion LLMs, [**Nemotron-Labs-Sigma**](https://research.nvidia.com/labs/genair/sigma/) and [**Nemotron-Labs-Diffusion**](https://github.com/NVlabs/Nemotron-Labs-Diffusion), generate many tokens per forward pass and deliver several times the throughput of standard autoregressive models.
+I am currently focused on **agents for coding and scientific discovery**, and on **diffusion language models** that make them fast: our open [**Nemotron-Labs-Sigma**](https://research.nvidia.com/labs/genair/sigma/) and [**Nemotron-Labs-Diffusion**](https://github.com/NVlabs/Nemotron-Labs-Diffusion) models generate many tokens at once, for several times the throughput of standard LLMs.
 
 My work has moved from research into widely used systems, including the first AI-based global weather foundation model (**FourCastNet**) and generative weather downscaling (**CorrDiff**), published in **Nature** and adopted by **The Weather Channel**.
 
@@ -32,7 +30,7 @@ I serve as an **IEEE SPS Distinguished Industry Speaker**, and a recipient of th
 ## 📰 News
 
 - **December 7, 2026** — First live demo of **Nemotron-Labs-Sigma** at the NVIDIA booth at **NeurIPS 2026** (Sydney).
-- **November 16, 2026** — Released **Nemotron-Labs-Sigma**, an open model family of continuous diffusion language models: 14 checkpoints at 3B/8B (base, instruct, few-step distilled, and self-speculative). Distilled models generate 8 tokens per forward on math and 4 on code with accuracy preserved, and self-speculation gives ~3.5x speedup over next-token prediction. [Project page](https://research.nvidia.com/labs/genair/sigma/) | [Model family (Hugging Face)](https://huggingface.co/collections/nvidia/nemotron-labs-sigma) | [Announcement](https://x.com/MardaniMorteza/status/2122392994188079562)
+- **November 16, 2026** — Released **Nemotron-Labs-Sigma**, an open family of continuous diffusion language models (3B/8B). [Project](https://research.nvidia.com/labs/genair/sigma/) | [Models](https://huggingface.co/collections/nvidia/nemotron-labs-sigma) | [Announcement](https://x.com/MardaniMorteza/status/2122392994188079562)
 - **October 2, 2026** — Posted on arXiv: *Large Language Continuous Diffusion Models* (Nemotron-Labs-Sigma paper) ([arXiv](https://arxiv.org/abs/2610.02665))
 - **2026** — Released **Nemotron-Labs-Diffusion**: the first tri-mode language model family that unifies autoregressive, diffusion, and self-speculation decoding in one set of weights (switchable via attention masks at inference), delivering strong quality with up to ~4x single-user throughput gains. [Tech report](https://lnkd.in/g8PFE6Hi) | [Open-source models](https://lnkd.in/gbU7G6Em)
 - **May 18, 2026** — Posted on arXiv: *Continuous Diffusion Scales Competitively with Discrete Diffusion for Language* ([arXiv](https://arxiv.org/abs/2605.18530))
